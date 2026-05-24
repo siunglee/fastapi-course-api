@@ -1,0 +1,26 @@
+[
+  {
+    "subject": "운영체제",
+    "year": "2025",
+    "term": "1",
+    "score": "A0"
+  },
+  {
+    "subject": "컴퓨터네트워크",
+    "year": "2025",
+    "term": "2",
+    "score": "B+"
+  },
+  {
+    "subject": "인공지능",
+    "year": "2026",
+    "term": "1",
+    "score": "A+"
+  },
+  {
+    "subject": "데이터베이스",
+    "year": "2026",
+    "term": "2",
+    "score": "A+"
+  }
+]
